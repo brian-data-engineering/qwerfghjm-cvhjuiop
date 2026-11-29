@@ -6,7 +6,7 @@ soccer:
   score:
     home: 0
     away: 1
-  status: live
+  status: result
   time: 01:00
 basketball:
 - id: 76966042
@@ -14,10 +14,37 @@ basketball:
     home: Costa Rica
     away: Nicaragua
   score:
-    home: 28
-    away: 42
-  status: live
+    home: 64
+    away: 86
+  status: result
   time: 01:00
-tennis: []
+tennis:
+- id: 76916762
+  teams:
+    home: Faurel, Thomas
+    away: Duran, Tuncay
+  score:
+    home: 1
+    away: 0
+  status: live
+  time: 09:00
 ice_hockey: []
-table_tennis: []
+table_tennis:
+- id: 77287374
+  teams:
+    home: Mutl, David
+    away: Pantak, Josef
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 04:00
+- id: 77241852
+  teams:
+    home: Adach, Rafal
+    away: Sawicki, Grzegorz
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 05:40
