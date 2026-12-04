@@ -1,4 +1,31 @@
-soccer: []
+soccer:
+- id: 75049152
+  teams:
+    home: US Biskra
+    away: USM Khenchela
+  score:
+    home: 0
+    away: 0
+  status: result
+  time: '14:30'
+- id: 75049150
+  teams:
+    home: ES Setif
+    away: Js El Biar
+  score:
+    home: 0
+    away: 0
+  status: live
+  time: '16:45'
+- id: 75049138
+  teams:
+    home: MB Rouisset
+    away: CS Constantine
+  score:
+    home: 0
+    away: 1
+  status: live
+  time: '16:45'
 basketball:
 - id: 72016914
   teams:
@@ -7,9 +34,27 @@ basketball:
   score:
     home: 99
     away: 107
-  status: recentlyended
+  status: result
   time: 06:30
-tennis: []
+- id: 72016916
+  teams:
+    home: Illawarra
+    away: Sydney
+  score:
+    home: 100
+    away: 87
+  status: result
+  time: 08:30
+tennis:
+- id: 77168236
+  teams:
+    home: Mena, Facundo
+    away: Turcanu, Radu David
+  score:
+    home: 2
+    away: 0
+  status: recentlyended
+  time: '16:00'
 ice_hockey: []
 table_tennis:
 - id: 77424702
