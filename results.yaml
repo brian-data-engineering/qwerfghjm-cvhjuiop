@@ -1,68 +1,59 @@
-soccer:
-- id: 75049152
-  teams:
-    home: US Biskra
-    away: USM Khenchela
-  score:
-    home: 0
-    away: 0
-  status: result
-  time: '14:30'
-- id: 75049150
-  teams:
-    home: ES Setif
-    away: Js El Biar
-  score:
-    home: 0
-    away: 0
-  status: live
-  time: '16:45'
-- id: 75049138
-  teams:
-    home: MB Rouisset
-    away: CS Constantine
-  score:
-    home: 0
-    away: 1
-  status: live
-  time: '16:45'
-basketball:
-- id: 72016914
-  teams:
-    home: Breakers
-    away: Melbourne Utd.
-  score:
-    home: 99
-    away: 107
-  status: result
-  time: 06:30
-- id: 72016916
-  teams:
-    home: Illawarra
-    away: Sydney
-  score:
-    home: 100
-    away: 87
-  status: result
-  time: 08:30
-tennis:
-- id: 77168236
-  teams:
-    home: Mena, Facundo
-    away: Turcanu, Radu David
-  score:
-    home: 2
-    away: 0
-  status: recentlyended
-  time: '16:00'
+soccer: []
+basketball: []
+tennis: []
 ice_hockey: []
 table_tennis:
-- id: 77424702
+- id: 77457108
   teams:
-    home: Andrle, Tomas
-    away: Kucirek, Ondrej
+    home: Schopf, Karel
+    away: Svacha, Ondrej
   score:
-    home: 3
-    away: 2
-  status: result
+    home: 1
+    away: 3
+  status: recentlyended
   time: 00:00
+- id: 77457076
+  teams:
+    home: Vizek, Martin
+    away: Bayer, Ales
+  score:
+    home: 1
+    away: 3
+  status: recentlyended
+  time: 00:00
+- id: 77457082
+  teams:
+    home: Vlachy, Lubos
+    away: Urban, Roman
+  score:
+    home: 1
+    away: 3
+  status: recentlyended
+  time: 00:00
+- id: 77457052
+  teams:
+    home: Hradecky, Jakub
+    away: Tuma, Daniel
+  score:
+    home: 1
+    away: 2
+  status: live
+  time: 00:30
+- id: 77457104
+  teams:
+    home: Louda, Jiri
+    away: Regner, Michal
+  score:
+    home: 0
+    away: 2
+  status: live
+  time: 00:30
+- id: 77457042
+  teams:
+    home: Pleskot, Jan
+    away: Havel, Ladislav
+  score:
+    home: 2
+    away: 1
+  status: live
+  time: 00:30
