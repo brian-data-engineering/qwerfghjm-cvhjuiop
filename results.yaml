@@ -7,10 +7,37 @@ basketball:
   score:
     home: 101
     away: 81
-  status: recentlyended
+  status: result
   time: 04:00
+- id: 72016924
+  teams:
+    home: Sydney
+    away: Perth
+  score:
+    home: 89
+    away: 90
+  status: result
+  time: 06:00
 tennis: []
-ice_hockey: []
+ice_hockey:
+- id: 73238668
+  teams:
+    home: Ferencvaros-Esmtk
+    away: Milano HC
+  score:
+    home: 3
+    away: 1
+  status: live
+  time: '14:30'
+- id: 73238670
+  teams:
+    home: BW Linz
+    away: Fehervar
+  score:
+    home: 4
+    away: 1
+  status: live
+  time: '15:00'
 table_tennis:
 - id: 77486736
   teams:
