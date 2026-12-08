@@ -1,6 +1,33 @@
-soccer: []
-basketball: []
-tennis: []
+soccer:
+- id: 77530402
+  teams:
+    home: FAC Wien
+    away: ASK Voitsberg
+  score:
+    home: 5
+    away: 2
+  status: result
+  time: '13:30'
+basketball:
+- id: 73496036
+  teams:
+    home: Timberwolves
+    away: Mistelbach
+  score:
+    home: 67
+    away: 72
+  status: live
+  time: '14:30'
+tennis:
+- id: 77531696
+  teams:
+    home: Arnaboldi, Federico
+    away: Miyoshi, Kenta (2004)
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: 09:00
 ice_hockey: []
 table_tennis:
 - id: 77551440
