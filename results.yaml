@@ -1,86 +1,140 @@
-soccer:
-- id: 77530402
-  teams:
-    home: FAC Wien
-    away: ASK Voitsberg
-  score:
-    home: 5
-    away: 2
-  status: result
-  time: '13:30'
-basketball:
-- id: 73496036
-  teams:
-    home: Timberwolves
-    away: Mistelbach
-  score:
-    home: 67
-    away: 72
-  status: live
-  time: '14:30'
-tennis:
-- id: 77531696
-  teams:
-    home: Arnaboldi, Federico
-    away: Miyoshi, Kenta (2004)
-  score:
-    home: 0
-    away: 2
-  status: result
-  time: 09:00
+soccer: []
+basketball: []
+tennis: []
 ice_hockey: []
 table_tennis:
-- id: 77551440
+- id: 77598254
   teams:
-    home: Kosar, Vaclav
-    away: Regner, Tomas
+    home: Brozik, Karel
+    away: Chlebecek, Marek
   score:
     home: 3
     away: 0
   status: result
   time: 00:00
-- id: 77551250
+- id: 77598088
   teams:
-    home: Musil, Milan
-    away: Prokupek, Jaroslav
+    home: Grohsgott, Jiri
+    away: Madle, Ludek
   score:
     home: 3
-    away: 2
+    away: 1
   status: result
   time: 00:00
-- id: 77551526
+- id: 77598304
   teams:
-    home: Rychtar, Jiri
-    away: Roeckel, Sascha
-  score:
-    home: 3
-    away: 2
-  status: result
-  time: 00:00
-- id: 77551462
-  teams:
-    home: Jira, Jiri
-    away: Koch, Jiri
+    home: Postelt, Tomas
+    away: Zahradka, Michal
   score:
     home: 2
     away: 3
   status: result
-  time: 00:30
-- id: 77551588
+  time: 00:00
+- id: 77598258
   teams:
-    home: Kucirek, Ondrej
-    away: Stefek, Martin
+    home: Hlawatschke, Ales
+    away: Bayer, Ales
   score:
     home: 3
     away: 1
   status: result
   time: 00:30
-- id: 77620086
+- id: 77598280
   teams:
-    home: Postelt, Vladimir
-    away: Mikuska, Alexander
+    home: Potensky, Jan
+    away: Cernik, Jaromir
   score:
     home: 3
     away: 1
   status: result
   time: 00:30
+- id: 77598224
+  teams:
+    home: Zeman, Lukas
+    away: Vavrecka, Michal
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 00:30
+- id: 77598060
+  teams:
+    home: Chlebecek, Marek
+    away: Dvorak, Vitek
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: 01:00
+- id: 77598140
+  teams:
+    home: Madle, Ludek
+    away: Hejduk, Alexander
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 01:00
+- id: 77598222
+  teams:
+    home: Zahradka, Michal
+    away: Huk, Martin
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 01:00
+- id: 77598090
+  teams:
+    home: Brozik, Karel
+    away: Bayer, Ales
+  score:
+    home: 3
+    away: 2
+  status: recentlyended
+  time: 01:30
+- id: 77598042
+  teams:
+    home: Grohsgott, Jiri
+    away: Cernik, Jaromir
+  score:
+    home: 3
+    away: 1
+  status: recentlyended
+  time: 01:30
+- id: 77598252
+  teams:
+    home: Postelt, Tomas
+    away: Vavrecka, Michal
+  score:
+    home: 3
+    away: 1
+  status: recentlyended
+  time: 01:30
+- id: 77598300
+  teams:
+    home: Dvorak, Vitek
+    away: Hlawatschke, Ales
+  score:
+    home: 0
+    away: 0
+  status: live
+  time: 02:00
+- id: 77598248
+  teams:
+    home: Hejduk, Alexander
+    away: Potensky, Jan
+  score:
+    home: 0
+    away: 0
+  status: live
+  time: 02:00
+- id: 77598106
+  teams:
+    home: Huk, Martin
+    away: Zeman, Lukas
+  score:
+    home: 0
+    away: 0
+  status: live
+  time: 02:00
