@@ -1,7 +1,430 @@
-soccer: []
-basketball: []
-tennis: []
-ice_hockey: []
+soccer:
+- id: 77467608
+  teams:
+    home: MC Alger
+    away: ES Setif
+  score:
+    home: 1
+    away: 1
+  status: result
+  time: '19:00'
+- id: 77155968
+  teams:
+    home: Colo Colo
+    away: O' Higgins
+  score:
+    home: 2
+    away: 0
+  status: live
+  time: '21:00'
+- id: 77155970
+  teams:
+    home: U. de Chile
+    away: Coquimbo U.
+  score:
+    home: 2
+    away: 0
+  status: live
+  time: '21:00'
+- id: 77435266
+  teams:
+    home: Nacional Medellin
+    away: Once Caldas
+  score:
+    home: 2
+    away: 2
+  status: result
+  time: 00:30
+- id: 77435264
+  teams:
+    home: Santa Fe
+    away: Ind. Medelli
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: 00:30
+- id: 77367784
+  teams:
+    home: Alajuelense
+    away: Saprissa
+  score:
+    home: 1
+    away: 0
+  status: result
+  time: 02:00
+basketball:
+- id: 72016928
+  teams:
+    home: Illawarra
+    away: Tasmania Jackjumpers
+  score:
+    home: 92
+    away: 87
+  status: result
+  time: 08:30
+- id: 72653764
+  teams:
+    home: Hallmann Vienna
+    away: Kufstein Towers
+  score:
+    home: 67
+    away: 85
+  status: result
+  time: '17:00'
+tennis:
+- id: 77611054
+  teams:
+    home: Sakamoto, Rei
+    away: Basile, Pierluigi
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '13:00'
+- id: 77613768
+  teams:
+    home: Kouame, Moise
+    away: Kumstat, Jan
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '14:35'
+- id: 77611258
+  teams:
+    home: Cina, Federico
+    away: Schwaerzler, Joel
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '18:35'
+- id: 77611286
+  teams:
+    home: Landaluce, Martin
+    away: Blanch, Darwin
+  score:
+    home: 3
+    away: 0
+  status: recentlyended
+  time: '20:35'
+- id: 77402242
+  teams:
+    home: Pieleanu, Rares Teodor
+    away: Miyoshi, Kenta (2004)
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: '10:00'
+- id: 77402238
+  teams:
+    home: Kravchenko, Georgii
+    away: Deckers, Alec
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '11:00'
+- id: 77402244
+  teams:
+    home: Monday, Johannus
+    away: Holmgren, August
+  score:
+    home: 2
+    away: 1
+  status: result
+  time: '12:25'
+- id: 77402248
+  teams:
+    home: Cazaux, Arthur
+    away: Marrero Curbelo, Ivan
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '15:45'
+- id: 77402246
+  teams:
+    home: Moller, Elmer
+    away: Pieczonka, Filip
+  score:
+    home: 2
+    away: 1
+  status: result
+  time: '17:10'
+- id: 77402266
+  teams:
+    home: Gadamauri B / Geerts M
+    away: Charlton J / Jones B
+  score:
+    home: 2
+    away: 1
+  status: result
+  time: '13:25'
+- id: 77402260
+  teams:
+    home: Duda F / Wehnelt K
+    away: Shepp A / Slavic N
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: '15:20'
+- id: 77402264
+  teams:
+    home: Overbeck C E / Poulsen O B
+    away: Blancaneaux G / Vega Hernandez D
+  score:
+    home: 2
+    away: 1
+  status: result
+  time: '16:50'
+- id: 77402262
+  teams:
+    home: Bianchi J J / Sheehy J
+    away: Holmgren A / Ingildsen J
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '19:05'
+- id: 77402280
+  teams:
+    home: Chopra, Keshav
+    away: Ambrogi, Luciano Emanuel
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: '16:00'
+- id: 77402298
+  teams:
+    home: Hollender, Nicolas
+    away: Alves, Mateus
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: '16:00'
+- id: 77402278
+  teams:
+    home: Gomez, Juan Sebastian
+    away: de Dios, Felipe
+  score:
+    home: 1
+    away: 2
+  status: result
+  time: '17:30'
+- id: 77402296
+  teams:
+    home: Aboian, Valerio
+    away: Fernandez, Bruno
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '18:05'
+- id: 77402314
+  teams:
+    home: Arias B / Zeballos F
+    away: Claverie L / Ganesan A
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '19:20'
+- id: 77402320
+  teams:
+    home: Covato M / Voelzke G
+    away: Alvarez L C / Magadan A
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: '20:05'
+- id: 77402318
+  teams:
+    home: Agamenone F / Hollender N
+    away: Matta A / Urrea A
+  score:
+    home: 1
+    away: 0
+  status: live
+  time: '20:30'
+- id: 77402316
+  teams:
+    home: Basel V / Fernandez B
+    away: Ambrogi L E / Farjat T
+  score:
+    home: 0
+    away: 1
+  status: live
+  time: '20:55'
+- id: 77402330
+  teams:
+    home: Ajdukovic, Duje
+    away: Ouakaa, Aziz
+  score:
+    home: 1
+    away: 2
+  status: result
+  time: '10:00'
+- id: 77402326
+  teams:
+    home: Bennani, Karim
+    away: Carboni, Lorenzo
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '10:00'
+- id: 77402332
+  teams:
+    home: Martin Manzano, Juan Cruz
+    away: Carballes Baena, Roberto
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: '10:00'
+- id: 77402328
+  teams:
+    home: Bailly, Gilles Arnaud
+    away: Broska, Florian
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '12:25'
+ice_hockey:
+- id: 73238702
+  teams:
+    home: Salzburg
+    away: Olimpija Ljubljana
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '18:15'
+- id: 72117510
+  teams:
+    home: Hermes
+    away: Iisalmen Peli-Karhut
+  score:
+    home: 2
+    away: 1
+  status: result
+  time: '16:30'
+- id: 72484222
+  teams:
+    home: Nuremberg
+    away: Ingolstadt
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '18:30'
+- id: 77652332
+  teams:
+    home: Poland
+    away: Japan
+  score:
+    home: 2
+    away: 5
+  status: result
+  time: '15:00'
+- id: 77652330
+  teams:
+    home: Estonia
+    away: Lithuania
+  score:
+    home: 2
+    away: 1
+  status: result
+  time: '18:30'
+- id: 77652310
+  teams:
+    home: Republic of Korea
+    away: France
+  score:
+    home: 2
+    away: 9
+  status: result
+  time: '11:30'
+- id: 75450578
+  teams:
+    home: Finland
+    away: Czech Republic
+  score:
+    home: 5
+    away: 4
+  status: result
+  time: '17:00'
+- id: 75450580
+  teams:
+    home: Sweden
+    away: Switzerland
+  score:
+    home: 2
+    away: 5
+  status: result
+  time: '18:45'
+- id: 72119592
+  teams:
+    home: Lulea
+    away: MODO
+  score:
+    home: 5
+    away: 0
+  status: result
+  time: '17:00'
+- id: 72119594
+  teams:
+    home: Skelleftea
+    away: Linkopings
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '17:00'
+- id: 72119596
+  teams:
+    home: SDE Hockey
+    away: Farjestad
+  score:
+    home: 4
+    away: 1
+  status: result
+  time: '18:00'
+- id: 72909834
+  teams:
+    home: New Jersey Devils
+    away: Detroit
+  score:
+    home: 7
+    away: 1
+  status: result
+  time: 00:00
+- id: 72909836
+  teams:
+    home: Dallas
+    away: Toronto
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 00:30
+- id: 72909838
+  teams:
+    home: Los Angeles Kings
+    away: San Jose
+  score:
+    home: 6
+    away: 3
+  status: result
+  time: 02:30
 table_tennis:
 - id: 77640630
   teams:
