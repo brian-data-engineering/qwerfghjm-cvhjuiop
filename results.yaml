@@ -1,6 +1,69 @@
 soccer: []
-basketball: []
-tennis: []
+basketball:
+- id: 72016940
+  teams:
+    home: Perth
+    away: Melbourne Utd.
+  score:
+    home: 113
+    away: 123
+  status: result
+  time: '10:30'
+tennis:
+- id: 77841746
+  teams:
+    home: Cigarran, Thiago
+    away: Wong, Tsz Fu
+  score:
+    home: 2
+    away: 1
+  status: result
+  time: '14:05'
+- id: 77841748
+  teams:
+    home: Ortenblad Nogueira, Henrique
+    away: Fontes D Amorim, Francisco
+  score:
+    home: null
+    away: null
+  status: result
+  time: '14:05'
+- id: 77762640
+  teams:
+    home: Villanueva, Gonzalo
+    away: Zanellato, Nicolas
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '14:05'
+- id: 77842322
+  teams:
+    home: Goncalves Ceolin, Joao Vitor
+    away: De la Fuente, Santiago
+  score:
+    home: 0
+    away: 2
+  status: recentlyended
+  time: '15:30'
+- id: 77841758
+  teams:
+    home: Goncalves Dos Santos, Mateus
+    away: Chabalgoity, Pedro Henrique
+  score:
+    home: 0
+    away: 1
+  status: live
+  time: '17:00'
+- id: 77841756
+  teams:
+    home: Martinez, Tomas
+    away: Ribero, Franco
+  score:
+    home: 0
+    away: 0
+  status: live
+  time: '17:00'
 ice_hockey: []
 table_tennis:
 - id: 77832174
@@ -273,3 +336,57 @@ table_tennis:
     away: 1
   status: result
   time: 04:30
+- id: 77866914
+  teams:
+    home: Adam, Radim
+    away: Osvald, Petr
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 07:00
+- id: 77866400
+  teams:
+    home: Klement, Milan
+    away: Regner, Michal
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: 07:00
+- id: 77866442
+  teams:
+    home: Novotny, Ladislav
+    away: Madle, Ludek
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 07:00
+- id: 77866868
+  teams:
+    home: Syroha, Michal
+    away: Strnad, Jaroslav (1964)
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: 07:00
+- id: 77866648
+  teams:
+    home: Wawrosz, Pavel
+    away: Revay, Radomir
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 07:00
+- id: 77866394
+  teams:
+    home: Hruska Sr, Vaclav
+    away: Vrabec, Milan
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: 07:30
