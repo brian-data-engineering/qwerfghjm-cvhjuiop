@@ -37,7 +37,7 @@ table_tennis:
   score:
     home: 3
     away: 1
-  status: recentlyended
+  status: result
   time: 00:30
 - id: 77902056
   teams:
@@ -64,16 +64,16 @@ table_tennis:
   score:
     home: 3
     away: 0
-  status: recentlyended
+  status: result
   time: 01:00
 - id: 77902028
   teams:
     home: Trinta, Mihail
     away: Vlachy, Lubos
   score:
-    home: 2
+    home: 3
     away: 2
-  status: live
+  status: result
   time: 01:00
 - id: 77901948
   teams:
@@ -81,6 +81,141 @@ table_tennis:
     away: Sychra, Martin
   score:
     home: 2
-    away: 2
-  status: live
+    away: 3
+  status: result
   time: 01:00
+- id: 77902086
+  teams:
+    home: Didi, Julius
+    away: Stefek, Martin
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 01:30
+- id: 77902144
+  teams:
+    home: Kasnik, Sebastian
+    away: Hofman, Denis
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 01:30
+- id: 77902186
+  teams:
+    home: Pastorek, Ondrej
+    away: Pleskot, Jan
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: 01:30
+- id: 77902066
+  teams:
+    home: Bartunek, Radek
+    away: Smrcek, Milan
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 02:00
+- id: 77902094
+  teams:
+    home: Sychra, Martin
+    away: Svacha, Ondrej
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: 02:00
+- id: 77902180
+  teams:
+    home: Vlachy, Lubos
+    away: Hasmanda, Rostislav
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: 02:00
+- id: 77901956
+  teams:
+    home: Hofman, Denis
+    away: Wagner, Mark Robin
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 02:30
+- id: 77902108
+  teams:
+    home: Pleskot, Jan
+    away: Trinta, Mihail
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 02:30
+- id: 77901914
+  teams:
+    home: Stefek, Martin
+    away: Picek, Petr
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 02:30
+- id: 77902190
+  teams:
+    home: Bartunek, Radek
+    away: Didi, Julius
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 03:00
+- id: 77901938
+  teams:
+    home: Sychra, Martin
+    away: Kasnik, Sebastian
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: 03:00
+- id: 77901902
+  teams:
+    home: Vlachy, Lubos
+    away: Pastorek, Ondrej
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 03:00
+- id: 77902076
+  teams:
+    home: Picek, Petr
+    away: Smrcek, Milan
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 03:30
+- id: 77902178
+  teams:
+    home: Trinta, Mihail
+    away: Hasmanda, Rostislav
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: 03:30
+- id: 77901792
+  teams:
+    home: Wagner, Mark Robin
+    away: Svacha, Ondrej
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 03:30
