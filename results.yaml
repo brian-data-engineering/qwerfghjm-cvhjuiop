@@ -1,14 +1,50 @@
-soccer: []
+soccer:
+- id: 72897470
+  teams:
+    home: Adelaide United FC
+    away: Newcastle United Jets FC
+  score:
+    home: 1
+    away: 1
+  status: result
+  time: 08:00
+- id: 73928210
+  teams:
+    home: Wellington Phoenix
+    away: Brisbane Roar FC
+  score:
+    home: 4
+    away: 0
+  status: result
+  time: 02:00
+- id: 73928212
+  teams:
+    home: Sydney FC W
+    away: Central Coast Mariners
+  score:
+    home: 0
+    away: 1
+  status: result
+  time: 06:00
 basketball:
 - id: 72016950
   teams:
     home: Illawarra
     away: Melbourne Utd.
   score:
-    home: 110
+    home: 112
     away: 97
-  status: live
+  status: result
   time: 04:00
+- id: 72016952
+  teams:
+    home: Cairns
+    away: Perth
+  score:
+    home: 113
+    away: 108
+  status: result
+  time: 06:00
 tennis: []
 ice_hockey: []
 table_tennis: []
