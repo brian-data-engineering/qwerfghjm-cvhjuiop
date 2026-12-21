@@ -24,7 +24,79 @@ soccer:
   score:
     home: 2
     away: 2
-  status: recentlyended
+  status: result
+  time: '14:00'
+- id: 73160548
+  teams:
+    home: Olympiakos Nicosia
+    away: Pafos
+  score:
+    home: 1
+    away: 1
+  status: result
+  time: '17:00'
+- id: 73160552
+  teams:
+    home: Ypsonas
+    away: Aradippou
+  score:
+    home: 1
+    away: 0
+  status: result
+  time: '17:00'
+- id: 72221504
+  teams:
+    home: Chelsea
+    away: Aston Villa
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: '20:00'
+- id: 72961132
+  teams:
+    home: 'VfL Wolfsburg Women '
+    away: Berlin
+  score:
+    home: 4
+    away: 1
+  status: result
+  time: '17:00'
+- id: 74172626
+  teams:
+    home: Pas Pyrgos
+    away: Panthrakikos
+  score:
+    home: 1
+    away: 1
+  status: result
+  time: '13:00'
+- id: 74172612
+  teams:
+    home: Tripolis B
+    away: Panionios
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: '13:00'
+- id: 77822624
+  teams:
+    home: Municipal
+    away: Xelaju MC
+  score:
+    home: 1
+    away: 1
+  status: result
+  time: 00:00
+- id: 75110572
+  teams:
+    home: Mumbai City
+    away: Inter Kashi FC
+  score:
+    home: 1
+    away: 0
+  status: result
   time: '14:00'
 basketball:
 - id: 72016954
@@ -36,16 +108,250 @@ basketball:
     away: 94
   status: result
   time: 08:30
+- id: 74320880
+  teams:
+    home: Caxias Do Sul
+    away: Mogi Das Cruzes
+  score:
+    home: 19
+    away: 25
+  status: live
+  time: '22:30'
+- id: 74320882
+  teams:
+    home: Paulistano
+    away: Minas
+  score:
+    home: 19
+    away: 19
+  status: live
+  time: '22:30'
 tennis:
 - id: 77910262
   teams:
     home: Sinner, Jannik (Srl)
     away: Halys, Quentin (Srl)
   score:
+    home: 2
+    away: 0
+  status: result
+  time: '15:00'
+- id: 77910260
+  teams:
+    home: Norrie, Cameron (Srl)
+    away: Humbert, Ugo (Srl)
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: '16:00'
+- id: 77910258
+  teams:
+    home: Ugo Carabelli, Camilo (Srl)
+    away: Vacherot, Valentin (Srl)
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '17:00'
+- id: 77910256
+  teams:
+    home: Tien, Learner (Srl)
+    away: Machac, Tomas (Srl)
+  score:
+    home: 2
+    away: 1
+  status: result
+  time: '18:00'
+- id: 77910254
+  teams:
+    home: Auger Aliassime, Felix (SRL)
+    away: Mannarino, Adrian (Srl)
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '19:00'
+- id: 77910252
+  teams:
+    home: Burruchaga, Roman Andres (Srl)
+    away: Brooksby, Jenson (Srl)
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: '20:00'
+- id: 77910250
+  teams:
+    home: Majchrzak, Kamil (Srl)
+    away: Fonseca, Joao (Srl)
+  score:
+    home: 1
+    away: 1
+  status: live
+  time: '21:00'
+- id: 77910248
+  teams:
+    home: Jodar, Rafael
+    away: Buse, Ignacio (Srl)
+  score:
     home: 1
     away: 0
   status: live
-  time: '15:00'
+  time: '22:00'
+- id: 77910512
+  teams:
+    home: Rybakina, Elena (Srl)
+    away: Wang, Xinyu (Srl)
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: 07:00
+- id: 77910510
+  teams:
+    home: Tagger, Lilli (Srl)
+    away: Timofeeva, Maria (Srl)
+  score:
+    home: 1
+    away: 2
+  status: result
+  time: 08:00
+- id: 77910508
+  teams:
+    home: Starodubtseva, Yulia (Srl)
+    away: Kalinskaya, Anna (Srl)
+  score:
+    home: 1
+    away: 2
+  status: result
+  time: 09:00
+- id: 77910506
+  teams:
+    home: Anisimova, Amanda (Srl)
+    away: Charaeva, Alina (SRL)
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '10:00'
+- id: 77910504
+  teams:
+    home: Osaka, Naomi (Srl)
+    away: Dart, Harriet (Srl)
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '11:00'
+- id: 77910502
+  teams:
+    home: Li, Ann (Srl)
+    away: Jeanjean, Leolia (Srl)
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: '12:00'
+- id: 77910500
+  teams:
+    home: Preston, Taylah (Srl)
+    away: Sasnovich, Aliaksandra (Srl)
+  score:
+    home: 1
+    away: 2
+  status: result
+  time: '13:00'
+- id: 77910498
+  teams:
+    home: Kostyuk, Marta (Srl)
+    away: Linette, M. (SRL)
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '14:00'
+- id: 78040448
+  teams:
+    home: Dean, Theodore
+    away: Gaillard, Timeo
+  score:
+    home: 2
+    away: 1
+  status: result
+  time: '15:30'
+- id: 78040360
+  teams:
+    home: Krupkin, Mark
+    away: Ratiu, Niels
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '15:30'
+- id: 78042884
+  teams:
+    home: Pandit, Aarjun
+    away: Zlotnik, Samuel
+  score:
+    home: 2
+    away: 1
+  status: result
+  time: '16:55'
+- id: 78040304
+  teams:
+    home: Padio, Hod'Abalo Isak
+    away: Baez, Alexander
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '15:30'
+- id: 78043280
+  teams:
+    home: Avendano Cadena, Miguel
+    away: Paardekooper, Stijn
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: '10:30'
+- id: 78043282
+  teams:
+    home: Cacao, Tiago
+    away: Ingles Garre, Sergio
+  score:
+    home: 2
+    away: 1
+  status: result
+  time: '10:30'
+- id: 78077744
+  teams:
+    home: Cacao, Tiago
+    away: Paardekooper, Stijn
+  score:
+    home: 1
+    away: 2
+  status: result
+  time: '15:40'
+- id: 78043292
+  teams:
+    home: Coman, Mihai Alexandru
+    away: Volz, Marcel
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: '12:00'
+- id: 78043294
+  teams:
+    home: Hatton, Peter
+    away: Ion, Nicola
+  score:
+    home: 2
+    away: 1
+  status: result
+  time: '13:55'
 ice_hockey: []
 table_tennis:
 - id: 77995272
@@ -847,7 +1153,7 @@ table_tennis:
   score:
     home: 2
     away: 3
-  status: recentlyended
+  status: result
   time: '15:00'
 - id: 78031214
   teams:
@@ -892,7 +1198,7 @@ table_tennis:
   score:
     home: 3
     away: 2
-  status: recentlyended
+  status: result
   time: '15:30'
 - id: 78031222
   teams:
@@ -901,7 +1207,7 @@ table_tennis:
   score:
     home: 0
     away: 3
-  status: recentlyended
+  status: result
   time: '15:30'
 - id: 78031588
   teams:
@@ -910,7 +1216,7 @@ table_tennis:
   score:
     home: 2
     away: 3
-  status: recentlyended
+  status: result
   time: '15:30'
 - id: 78031318
   teams:
@@ -919,5 +1225,437 @@ table_tennis:
   score:
     home: 3
     away: 0
-  status: recentlyended
+  status: result
   time: '15:30'
+- id: 78031270
+  teams:
+    home: Bilek, Zdenek
+    away: Jindrak, Lukas
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: '16:00'
+- id: 78031234
+  teams:
+    home: Biolek, Martin
+    away: Paril, Ondrej
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '16:00'
+- id: 78031584
+  teams:
+    home: Bradac, Petr
+    away: Gireth, Pavel
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '16:00'
+- id: 78031658
+  teams:
+    home: Grundel, Matej
+    away: Polasek, Radovan
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: '16:00'
+- id: 78031230
+  teams:
+    home: Nohejl, Vaclav (1975)
+    away: Vlachy, Lubos
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: '16:00'
+- id: 78031302
+  teams:
+    home: Framberk, Jan
+    away: Novotny, Jaroslav
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '16:30'
+- id: 78031586
+  teams:
+    home: Jezek, Michal
+    away: Wolf, Filip
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '16:30'
+- id: 78031232
+  teams:
+    home: Mares, Erik
+    away: Parizek, Martin
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '16:30'
+- id: 78031614
+  teams:
+    home: Prikasky, Libor
+    away: Tomica, Daniel
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '16:30'
+- id: 78031296
+  teams:
+    home: Novotny, Jaroslav
+    away: Vlachy, Lubos
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '17:00'
+- id: 78031190
+  teams:
+    home: Parizek, Martin
+    away: Jindrak, Lukas
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '17:00'
+- id: 78031274
+  teams:
+    home: Sedlacek, Michael
+    away: Paril, Ondrej
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: '17:00'
+- id: 78031578
+  teams:
+    home: Tomica, Daniel
+    away: Polasek, Radovan
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '17:00'
+- id: 78031648
+  teams:
+    home: Wolf, Filip
+    away: Gireth, Pavel
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '17:00'
+- id: 78031236
+  teams:
+    home: Bilek, Zdenek
+    away: Mares, Erik
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '17:30'
+- id: 78031622
+  teams:
+    home: Bradac, Petr
+    away: Jezek, Michal
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '17:30'
+- id: 78031626
+  teams:
+    home: Grundel, Matej
+    away: Prikasky, Libor
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '17:30'
+- id: 78031292
+  teams:
+    home: Nohejl, Vaclav (1975)
+    away: Framberk, Jan
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '17:30'
+- id: 78031256
+  teams:
+    home: Barta, Miroslav
+    away: Sulava, Lubor
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: '19:00'
+- id: 78031226
+  teams:
+    home: Navedla, Matyas
+    away: Szotek, David
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '19:00'
+- id: 78031192
+  teams:
+    home: Nohejl, Tomas
+    away: Kucharcik, Jan
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '19:00'
+- id: 78031590
+  teams:
+    home: Unzeitig, Daniel
+    away: Mrozek, Marian
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '19:00'
+- id: 78031632
+  teams:
+    home: Urbaniec, Radim
+    away: Svacha, Ondrej
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '19:00'
+- id: 78031594
+  teams:
+    home: Bereiter, Marek
+    away: Holub, Marek
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '19:30'
+- id: 78031314
+  teams:
+    home: Framberk, Jan
+    away: Vlachy, Lubos
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: '19:30'
+- id: 78031616
+  teams:
+    home: Franek, Tomas
+    away: Skakal, Martin
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '19:30'
+- id: 78031176
+  teams:
+    home: Kosar, Vaclav
+    away: Trinta, Mihail
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '19:30'
+- id: 78031200
+  teams:
+    home: Vavrecka, Michal
+    away: Burdik, Vitezslav
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '19:30'
+- id: 78031182
+  teams:
+    home: Kucharcik, Jan
+    away: Kosar, Vaclav
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: '20:00'
+- id: 78031592
+  teams:
+    home: Mrozek, Marian
+    away: Bereiter, Marek
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '20:00'
+- id: 78031228
+  teams:
+    home: Sulava, Lubor
+    away: Framberk, Jan
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: '20:00'
+- id: 78031636
+  teams:
+    home: Svacha, Ondrej
+    away: Franek, Tomas
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '20:00'
+- id: 78031316
+  teams:
+    home: Szotek, David
+    away: Vavrecka, Michal
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '20:00'
+- id: 78031168
+  teams:
+    home: Burdik, Vitezslav
+    away: Navedla, Matyas
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '20:30'
+- id: 78031598
+  teams:
+    home: Holub, Marek
+    away: Unzeitig, Daniel
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '20:30'
+- id: 78031604
+  teams:
+    home: Skakal, Martin
+    away: Urbaniec, Radim
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: '20:30'
+- id: 78031294
+  teams:
+    home: Trinta, Mihail
+    away: Nohejl, Tomas
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: '20:30'
+- id: 78031252
+  teams:
+    home: Vlachy, Lubos
+    away: Barta, Miroslav
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '20:30'
+- id: 78031264
+  teams:
+    home: Barta, Miroslav
+    away: Framberk, Jan
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '21:00'
+- id: 78031332
+  teams:
+    home: Navedla, Matyas
+    away: Vavrecka, Michal
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: '21:00'
+- id: 78031268
+  teams:
+    home: Nohejl, Tomas
+    away: Kosar, Vaclav
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '21:00'
+- id: 78031660
+  teams:
+    home: Unzeitig, Daniel
+    away: Bereiter, Marek
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: '21:00'
+- id: 78031662
+  teams:
+    home: Urbaniec, Radim
+    away: Franek, Tomas
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: '21:00'
+- id: 78031248
+  teams:
+    home: Kucharcik, Jan
+    away: Trinta, Mihail
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '21:30'
+- id: 78031624
+  teams:
+    home: Mrozek, Marian
+    away: Holub, Marek
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '21:30'
+- id: 78031174
+  teams:
+    home: Sulava, Lubor
+    away: Vlachy, Lubos
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '21:30'
+- id: 78031650
+  teams:
+    home: Svacha, Ondrej
+    away: Skakal, Martin
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '21:30'
+- id: 78031324
+  teams:
+    home: Szotek, David
+    away: Burdik, Vitezslav
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '21:30'
