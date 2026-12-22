@@ -9,8 +9,53 @@ basketball:
     away: 86
   status: result
   time: 06:30
-tennis: []
-ice_hockey: []
+tennis:
+- id: 77910246
+  teams:
+    home: Fils, Arthur (Srl)
+    away: Safiullin, Roman (Srl)
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '15:00'
+- id: 77910244
+  teams:
+    home: Borges, Nuno (Srl)
+    away: Duckworth, James (Srl)
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '16:00'
+- id: 77910242
+  teams:
+    home: Vallejo, Adolfo Daniel (Srl)
+    away: Etcheverry, Tomas Martin (Srl)
+  score:
+    home: 0
+    away: 1
+  status: live
+  time: '17:00'
+- id: 77910240
+  teams:
+    home: Paul, Tommy (Srl)
+    away: Fearnley, Jacob (Srl)
+  score:
+    home: 0
+    away: 0
+  status: live
+  time: '18:00'
+ice_hockey:
+- id: 73238724
+  teams:
+    home: Graz 99ers
+    away: Pustertal
+  score:
+    home: 1
+    away: 1
+  status: live
+  time: '17:30'
 table_tennis:
 - id: 78031570
   teams:
@@ -28,6 +73,15 @@ table_tennis:
   score:
     home: 3
     away: 0
+  status: result
+  time: 00:00
+- id: 78082792
+  teams:
+    home: Ruzicka, Jiri
+    away: Urbaniec, Radim
+  score:
+    home: 3
+    away: 2
   status: result
   time: 00:00
 - id: 78031216
@@ -100,6 +154,15 @@ table_tennis:
   score:
     home: 0
     away: 3
+  status: result
+  time: 01:30
+- id: 78082794
+  teams:
+    home: Ruzicka, Jiri
+    away: Franek, Tomas
+  score:
+    home: 3
+    away: 0
   status: result
   time: 01:30
 - id: 78031172
