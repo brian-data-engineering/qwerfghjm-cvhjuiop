@@ -1,5 +1,14 @@
 soccer: []
-basketball: []
+basketball:
+- id: 72016956
+  teams:
+    home: Breakers
+    away: Brisbane
+  score:
+    home: 98
+    away: 86
+  status: result
+  time: 06:30
 tennis: []
 ice_hockey: []
 table_tennis:
@@ -154,7 +163,7 @@ table_tennis:
   score:
     home: 3
     away: 1
-  status: recentlyended
+  status: result
   time: 03:00
 - id: 78031646
   teams:
@@ -163,5 +172,5 @@ table_tennis:
   score:
     home: 2
     away: 3
-  status: recentlyended
+  status: result
   time: 03:00
