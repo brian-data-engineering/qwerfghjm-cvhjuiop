@@ -1,4 +1,13 @@
-soccer: []
+soccer:
+- id: 73463784
+  teams:
+    home: Al Masry Club
+    away: El Gouna
+  score:
+    home: 5
+    away: 2
+  status: result
+  time: '15:00'
 basketball:
 - id: 72016958
   teams:
@@ -7,9 +16,45 @@ basketball:
   score:
     home: 91
     away: 99
-  status: recentlyended
+  status: result
   time: 09:00
-tennis: []
+tennis:
+- id: 77910152
+  teams:
+    home: Sinner, Jannik (Srl)
+    away: Humbert, Ugo (Srl)
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '15:00'
+- id: 77910154
+  teams:
+    home: Ugo Carabelli, Camilo (Srl)
+    away: Tien, Learner (Srl)
+  score:
+    home: 2
+    away: 0
+  status: recentlyended
+  time: '16:00'
+- id: 77910142
+  teams:
+    home: Auger Aliassime, Felix (SRL)
+    away: Brooksby, Jenson (Srl)
+  score:
+    home: 2
+    away: 0
+  status: recentlyended
+  time: '17:00'
+- id: 77910144
+  teams:
+    home: Majchrzak, Kamil (Srl)
+    away: Jodar, Rafael
+  score:
+    home: 0
+    away: 0
+  status: live
+  time: '18:00'
 ice_hockey: []
 table_tennis:
 - id: 78065328
@@ -604,7 +649,7 @@ table_tennis:
   score:
     home: 2
     away: 3
-  status: recentlyended
+  status: result
   time: '10:30'
 - id: 78136190
   teams:
@@ -622,7 +667,7 @@ table_tennis:
   score:
     home: 0
     away: 3
-  status: recentlyended
+  status: result
   time: '10:30'
 - id: 78136206
   teams:
@@ -631,7 +676,7 @@ table_tennis:
   score:
     home: 1
     away: 3
-  status: recentlyended
+  status: result
   time: '10:30'
 - id: 78136070
   teams:
@@ -649,16 +694,16 @@ table_tennis:
   score:
     home: 3
     away: 0
-  status: recentlyended
+  status: result
   time: '11:00'
 - id: 78103720
   teams:
     home: Osvald, Petr
     away: Bosak, Vitezslav
   score:
-    home: 2
-    away: 0
-  status: live
+    home: 3
+    away: 1
+  status: result
   time: '11:00'
 - id: 78103638
   teams:
@@ -666,17 +711,17 @@ table_tennis:
     away: Hasmanda, Rostislav
   score:
     home: 2
-    away: 1
-  status: live
+    away: 3
+  status: result
   time: '11:00'
 - id: 78103684
   teams:
     home: Vejvoda, Viktor
     away: Regner, Michal
   score:
-    home: 0
-    away: 1
-  status: live
+    home: 3
+    away: 2
+  status: result
   time: '11:00'
 - id: 78103532
   teams:
@@ -684,6 +729,501 @@ table_tennis:
     away: Pilch, Jakub
   score:
     home: 1
-    away: 2
-  status: live
+    away: 3
+  status: result
   time: '11:00'
+- id: 78103596
+  teams:
+    home: Cernik, Jaromir
+    away: Smesny, Milan
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '11:30'
+- id: 78103492
+  teams:
+    home: Kowolowski, Miroslav
+    away: Hrabec, Tomas
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '11:30'
+- id: 78103582
+  teams:
+    home: Nemec, Stepan
+    away: Louda, Jiri
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '11:30'
+- id: 78103472
+  teams:
+    home: Revay, Radomir
+    away: Zika, Tadeas
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: '11:30'
+- id: 78103716
+  teams:
+    home: Vlachy, Lubos
+    away: Didi, Julius
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: '11:30'
+- id: 78103740
+  teams:
+    home: Bosak, Vitezslav
+    away: Kowolowski, Miroslav
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '12:00'
+- id: 78103722
+  teams:
+    home: Hasmanda, Rostislav
+    away: Vlachy, Lubos
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: '12:00'
+- id: 78103508
+  teams:
+    home: Pilch, Jakub
+    away: Revay, Radomir
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: '12:00'
+- id: 78103634
+  teams:
+    home: Regner, Michal
+    away: Nemec, Stepan
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '12:00'
+- id: 78103578
+  teams:
+    home: Strnad, Jaroslav (1961)
+    away: Cernik, Jaromir
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '12:00'
+- id: 78103686
+  teams:
+    home: Didi, Julius
+    away: Stefek, Martin
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: '12:30'
+- id: 78103668
+  teams:
+    home: Hrabec, Tomas
+    away: Osvald, Petr
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '12:30'
+- id: 78103560
+  teams:
+    home: Louda, Jiri
+    away: Vejvoda, Viktor
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '12:30'
+- id: 78103590
+  teams:
+    home: Smesny, Milan
+    away: Cupec, Daniel
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '12:30'
+- id: 78103574
+  teams:
+    home: Zika, Tadeas
+    away: Wawrosz, Pavel
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: '12:30'
+- id: 78103640
+  teams:
+    home: Cupec, Daniel
+    away: Cernik, Jaromir
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '13:00'
+- id: 78103688
+  teams:
+    home: Osvald, Petr
+    away: Kowolowski, Miroslav
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '13:00'
+- id: 78103536
+  teams:
+    home: Stefek, Martin
+    away: Vlachy, Lubos
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '13:00'
+- id: 78103538
+  teams:
+    home: Vejvoda, Viktor
+    away: Nemec, Stepan
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '13:00'
+- id: 78103734
+  teams:
+    home: Wawrosz, Pavel
+    away: Revay, Radomir
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '13:00'
+- id: 78103612
+  teams:
+    home: Bosak, Vitezslav
+    away: Hrabec, Tomas
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: '13:30'
+- id: 78103504
+  teams:
+    home: Hasmanda, Rostislav
+    away: Didi, Julius
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '13:30'
+- id: 78103466
+  teams:
+    home: Pilch, Jakub
+    away: Zika, Tadeas
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '13:30'
+- id: 78103622
+  teams:
+    home: Regner, Michal
+    away: Louda, Jiri
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '13:30'
+- id: 78103644
+  teams:
+    home: Strnad, Jaroslav (1961)
+    away: Smesny, Milan
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '13:30'
+- id: 78103474
+  teams:
+    home: Framberk, Jan
+    away: Strnad, Jaroslav (1964)
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '15:00'
+- id: 78103704
+  teams:
+    home: Hubka, Miloslav
+    away: Horak, Pavel
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '15:00'
+- id: 78103626
+  teams:
+    home: Laburda, Frantisek
+    away: Neuwirth SR, Jaroslav
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '15:00'
+- id: 78103486
+  teams:
+    home: Oborny, Dominik
+    away: Heczko, David
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: '15:00'
+- id: 78103652
+  teams:
+    home: Sychra, Martin
+    away: Kasnik, Sebastian
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '15:00'
+- id: 78103488
+  teams:
+    home: Brozek, Tomas
+    away: Roeckel, Sascha
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '15:30'
+- id: 78103502
+  teams:
+    home: Hrabec, Jan
+    away: Hejl, Petr Junior
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '15:30'
+- id: 78103662
+  teams:
+    home: Langer, Daniel
+    away: Rychlik, Evzen
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '15:30'
+- id: 78103756
+  teams:
+    home: Svacha, Ondrej
+    away: Nemec, Stepan
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '15:30'
+- id: 78103554
+  teams:
+    home: Vlachy, Lubos
+    away: Syroha, Michal
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '15:30'
+- id: 78103708
+  teams:
+    home: Heczko, David
+    away: Hrabec, Jan
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '16:00'
+- id: 78103624
+  teams:
+    home: Horak, Pavel
+    away: Brozek, Tomas
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: '16:00'
+- id: 78103642
+  teams:
+    home: Kasnik, Sebastian
+    away: Svacha, Ondrej
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '16:00'
+- id: 78103550
+  teams:
+    home: Neuwirth SR, Jaroslav
+    away: Langer, Daniel
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: '16:00'
+- id: 78103654
+  teams:
+    home: Strnad, Jaroslav (1964)
+    away: Vlachy, Lubos
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '16:00'
+- id: 78103540
+  teams:
+    home: Hejl, Petr Junior
+    away: Oborny, Dominik
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: '16:30'
+- id: 78103534
+  teams:
+    home: Nemec, Stepan
+    away: Sychra, Martin
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '16:30'
+- id: 78103664
+  teams:
+    home: Roeckel, Sascha
+    away: Hubka, Miloslav
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '16:30'
+- id: 78103672
+  teams:
+    home: Rychlik, Evzen
+    away: Laburda, Frantisek
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: '16:30'
+- id: 78103736
+  teams:
+    home: Syroha, Michal
+    away: Framberk, Jan
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '16:30'
+- id: 78103692
+  teams:
+    home: Framberk, Jan
+    away: Vlachy, Lubos
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '17:00'
+- id: 78103542
+  teams:
+    home: Hubka, Miloslav
+    away: Brozek, Tomas
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '17:00'
+- id: 78103570
+  teams:
+    home: Laburda, Frantisek
+    away: Langer, Daniel
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '17:00'
+- id: 78103752
+  teams:
+    home: Oborny, Dominik
+    away: Hrabec, Jan
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '17:00'
+- id: 78103576
+  teams:
+    home: Sychra, Martin
+    away: Svacha, Ondrej
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '17:00'
+- id: 78103588
+  teams:
+    home: Heczko, David
+    away: Hejl, Petr Junior
+  score:
+    home: 2
+    away: 3
+  status: recentlyended
+  time: '17:30'
+- id: 78103518
+  teams:
+    home: Horak, Pavel
+    away: Roeckel, Sascha
+  score:
+    home: 3
+    away: 1
+  status: recentlyended
+  time: '17:30'
+- id: 78103694
+  teams:
+    home: Kasnik, Sebastian
+    away: Nemec, Stepan
+  score:
+    home: 0
+    away: 3
+  status: recentlyended
+  time: '17:30'
+- id: 78103512
+  teams:
+    home: Neuwirth SR, Jaroslav
+    away: Rychlik, Evzen
+  score:
+    home: 3
+    away: 2
+  status: recentlyended
+  time: '17:30'
+- id: 78103594
+  teams:
+    home: Strnad, Jaroslav (1964)
+    away: Syroha, Michal
+  score:
+    home: 3
+    away: 0
+  status: recentlyended
+  time: '17:30'
