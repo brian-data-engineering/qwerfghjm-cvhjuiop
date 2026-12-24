@@ -6,9 +6,27 @@ soccer:
   score:
     home: 1
     away: 0
-  status: live
+  status: result
   time: 02:00
-basketball: []
+basketball:
+- id: 72016960
+  teams:
+    home: Adelaide
+    away: Perth
+  score:
+    home: 103
+    away: 96
+  status: result
+  time: 08:00
+- id: 74320904
+  teams:
+    home: Brasilia
+    away: Franca
+  score:
+    home: 68
+    away: 75
+  status: result
+  time: 00:00
 tennis: []
 ice_hockey: []
 table_tennis:
