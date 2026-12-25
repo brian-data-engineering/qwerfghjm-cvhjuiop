@@ -5,10 +5,154 @@ basketball:
     home: Sydney
     away: Illawarra
   score:
-    home: 74
-    away: 68
-  status: live
+    home: 97
+    away: 98
+  status: result
   time: 08:30
+- id: 74787052
+  teams:
+    home: Monkey King
+    away: Z. Chouzhou Bank
+  score:
+    home: 66
+    away: 83
+  status: result
+  time: '11:35'
+- id: 74787084
+  teams:
+    home: Ningbo Rockets
+    away: Jiangsu Dragons
+  score:
+    home: 104
+    away: 98
+  status: result
+  time: '11:35'
+- id: 74787068
+  teams:
+    home: Shanghai Sharks
+    away: Shandong Hi-Speed
+  score:
+    home: 92
+    away: 96
+  status: result
+  time: '11:35'
+- id: 74786958
+  teams:
+    home: Shenzhen Leopards
+    away: Guangsha Lions
+  score:
+    home: 69
+    away: 70
+  status: result
+  time: '11:35'
+- id: 74787078
+  teams:
+    home: Sichuan Whales
+    away: Guangzhou L.L.
+  score:
+    home: 97
+    away: 82
+  status: result
+  time: '11:35'
+- id: 74787060
+  teams:
+    home: Flying Leopards
+    away: Rong Gang
+  score:
+    home: 109
+    away: 103
+  status: result
+  time: '12:00'
+- id: 74787050
+  teams:
+    home: Flying Tigers
+    away: Quanzhou Bank
+  score:
+    home: 74
+    away: 81
+  status: result
+  time: '12:00'
+- id: 74132012
+  teams:
+    home: Dubai
+    away: Sarajevo
+  score:
+    home: 87
+    away: 61
+  status: live
+  time: '15:30'
+- id: 73734772
+  teams:
+    home: Parma Permsky Kray
+    away: MBA Moscow
+  score:
+    home: 89
+    away: 83
+  status: result
+  time: '14:30'
+- id: 74527858
+  teams:
+    home: Hapoel Tel-Aviv
+    away: Hapoel Galil Elyon
+  score:
+    home: 77
+    away: 75
+  status: result
+  time: '11:00'
+- id: 72696532
+  teams:
+    home: Hokkaido
+    away: Crane Thunders
+  score:
+    home: 83
+    away: 81
+  status: result
+  time: '10:05'
+- id: 72696534
+  teams:
+    home: Tochigi Brex
+    away: Storks
+  score:
+    home: 84
+    away: 80
+  status: result
+  time: '10:05'
+- id: 78037934
+  teams:
+    home: Talk N Text
+    away: Nlex Road Warriors
+  score:
+    home: 83
+    away: 78
+  status: result
+  time: '11:00'
+- id: 73657648
+  teams:
+    home: Orions
+    away: Phoebus
+  score:
+    home: 80
+    away: 73
+  status: result
+  time: 05:00
+- id: 73657650
+  teams:
+    home: Sakers
+    away: Elephants
+  score:
+    home: 72
+    away: 77
+  status: result
+  time: 05:00
+- id: 73657652
+  teams:
+    home: Knights
+    away: Thunders
+  score:
+    home: 94
+    away: 95
+  status: result
+  time: 07:30
 tennis:
 - id: 78075982
   teams:
@@ -24,9 +168,9 @@ tennis:
     home: Swiatek, Iga
     away: Paolini, Jasmine
   score:
-    home: 0
+    home: 2
     away: 0
-  status: live
+  status: result
   time: 09:30
 ice_hockey:
 - id: 72166878
@@ -34,10 +178,37 @@ ice_hockey:
     home: Amur Khabarovsk
     away: Admiral
   score:
-    home: 1
-    away: 0
-  status: live
+    home: 2
+    away: 1
+  status: result
   time: 09:00
+- id: 72166882
+  teams:
+    home: Magnitogorsk
+    away: Avangard Omsk
+  score:
+    home: 1
+    away: 4
+  status: result
+  time: '14:00'
+- id: 72166884
+  teams:
+    home: Barys Astana
+    away: Traktor Chelyabinsk
+  score:
+    home: 2
+    away: 5
+  status: recentlyended
+  time: '14:30'
+- id: 72166880
+  teams:
+    home: Neftekhimik
+    away: Bars Kazan
+  score:
+    home: 0
+    away: 2
+  status: live
+  time: '16:00'
 table_tennis:
 - id: 78135200
   teams:
