@@ -1,7 +1,43 @@
 soccer: []
-basketball: []
-tennis: []
-ice_hockey: []
+basketball:
+- id: 72016962
+  teams:
+    home: Sydney
+    away: Illawarra
+  score:
+    home: 74
+    away: 68
+  status: live
+  time: 08:30
+tennis:
+- id: 78075982
+  teams:
+    home: Sabalenka, Aryna
+    away: Osaka, Naomi
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: 05:00
+- id: 78076060
+  teams:
+    home: Swiatek, Iga
+    away: Paolini, Jasmine
+  score:
+    home: 0
+    away: 0
+  status: live
+  time: 09:30
+ice_hockey:
+- id: 72166878
+  teams:
+    home: Amur Khabarovsk
+    away: Admiral
+  score:
+    home: 1
+    away: 0
+  status: live
+  time: 09:00
 table_tennis:
 - id: 78135200
   teams:
