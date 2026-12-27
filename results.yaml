@@ -13,9 +13,9 @@ soccer:
     home: Adelaide United FC
     away: Central Coast Mariners
   score:
-    home: 1
+    home: 3
     away: 0
-  status: live
+  status: result
   time: 09:00
 - id: 73928216
   teams:
@@ -54,8 +54,179 @@ basketball:
     away: 88
   status: result
   time: 06:00
+- id: 72653784
+  teams:
+    home: Kufstein Towers
+    away: Oberwart
+  score:
+    home: 40
+    away: 62
+  status: live
+  time: '16:00'
+- id: 74320906
+  teams:
+    home: Corinthians
+    away: EC Uniao Corinthians
+  score:
+    home: 70
+    away: 65
+  status: result
+  time: '14:00'
+- id: 74320910
+  teams:
+    home: Cruzeiro Basquete
+    away: Botafogo
+  score:
+    home: 91
+    away: 77
+  status: result
+  time: '14:00'
+- id: 74320912
+  teams:
+    home: Dos Campos
+    away: Brasilia
+  score:
+    home: 103
+    away: 60
+  status: result
+  time: '14:00'
+- id: 74320916
+  teams:
+    home: Osasco
+    away: Franca
+  score:
+    home: 67
+    away: 79
+  status: result
+  time: '14:00'
+- id: 74320908
+  teams:
+    home: Paulistano
+    away: Caxias Do Sul
+  score:
+    home: 82
+    away: 70
+  status: result
+  time: '14:00'
+- id: 74320914
+  teams:
+    home: Pinheiros SP
+    away: Bauru
+  score:
+    home: 82
+    away: 92
+  status: result
+  time: '14:00'
 tennis: []
-ice_hockey: []
+ice_hockey:
+- id: 73238750
+  teams:
+    home: Graz 99ers
+    away: Klagenfurt
+  score:
+    home: 2
+    away: 6
+  status: live
+  time: '14:30'
+- id: 72119196
+  teams:
+    home: Havirov
+    away: Zlin
+  score:
+    home: 5
+    away: 1
+  status: recentlyended
+  time: '14:00'
+- id: 72119190
+  teams:
+    home: Horacka
+    away: HC Dynamo Pardubice B
+  score:
+    home: 1
+    away: 4
+  status: result
+  time: '14:00'
+- id: 72119200
+  teams:
+    home: Banik Sokolov
+    away: Chomutov
+  score:
+    home: 2
+    away: 5
+  status: live
+  time: '15:00'
+- id: 72119194
+  teams:
+    home: Kolin
+    away: Slavia Prague
+  score:
+    home: 1
+    away: 1
+  status: live
+  time: '15:00'
+- id: 72119198
+  teams:
+    home: Litomerice
+    away: Dukla
+  score:
+    home: 0
+    away: 1
+  status: live
+  time: '16:00'
+- id: 72119202
+  teams:
+    home: Vsetin
+    away: Frydek Mistek
+  score:
+    home: 0
+    away: 0
+  status: live
+  time: '16:00'
+- id: 72484292
+  teams:
+    home: Augsburg
+    away: Nuremberg
+  score:
+    home: 4
+    away: 5
+  status: result
+  time: '13:00'
+- id: 72484294
+  teams:
+    home: Wolfsburg
+    away: Berlin
+  score:
+    home: 5
+    away: 7
+  status: result
+  time: '13:00'
+- id: 72484296
+  teams:
+    home: Bremerhaven
+    away: Iserlohn
+  score:
+    home: 2
+    away: 0
+  status: live
+  time: '15:30'
+- id: 72484298
+  teams:
+    home: Ingolstadt
+    away: Munich
+  score:
+    home: 1
+    away: 3
+  status: live
+  time: '15:30'
+- id: 72484300
+  teams:
+    home: Straubing
+    away: Krefeld
+  score:
+    home: 5
+    away: 1
+  status: live
+  time: '15:30'
 table_tennis:
 - id: 78167474
   teams:
@@ -291,6 +462,15 @@ table_tennis:
     away: 0
   status: result
   time: 07:00
+- id: 78180260
+  teams:
+    home: Dvorak, Vitek
+    away: Pycha, Patrik
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '11:30'
 - id: 78189532
   teams:
     home: Manhal Jr, Jan
@@ -903,3 +1083,21 @@ table_tennis:
     away: 3
   status: result
   time: 06:05
+- id: 78183644
+  teams:
+    home: Kurek, Pawel
+    away: Jozala, Waldemar
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 09:45
+- id: 78184354
+  teams:
+    home: Schaniel Krzysztof
+    away: Slawinski, Kacper
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: '11:35'
