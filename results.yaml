@@ -1,7 +1,511 @@
-soccer: []
+soccer:
+- id: 72897480
+  teams:
+    home: Sydney FC
+    away: Macarthur
+  score:
+    home: 1
+    away: 1
+  status: result
+  time: 08:00
+- id: 73928218
+  teams:
+    home: Western Sydney Wanderers
+    away: Canberra United FC
+  score:
+    home: 1
+    away: 2
+  status: result
+  time: 06:00
+- id: 73463802
+  teams:
+    home: Al Mokawloon
+    away: Abo Qair Semads
+  score:
+    home: 1
+    away: 0
+  status: result
+  time: '15:00'
+- id: 73463796
+  teams:
+    home: El Gouna
+    away: Ghazl El Mahallah
+  score:
+    home: 0
+    away: 1
+  status: result
+  time: '15:00'
+- id: 73463814
+  teams:
+    home: AL Ahly SC
+    away: Al Ittihad Alex
+  score:
+    home: 2
+    away: 0
+  status: live
+  time: '18:00'
+- id: 73463810
+  teams:
+    home: El Qanah FC
+    away: Petrojet FC
+  score:
+    home: 0
+    away: 0
+  status: live
+  time: '18:00'
+- id: 72740984
+  teams:
+    home: Altrincham
+    away: Barrow
+  score:
+    home: 1
+    away: 1
+  status: result
+  time: '15:00'
+- id: 72740988
+  teams:
+    home: Carlisle
+    away: Hartlepool
+  score:
+    home: 1
+    away: 2
+  status: result
+  time: '15:00'
+- id: 72740982
+  teams:
+    home: Fylde
+    away: Gateshead
+  score:
+    home: 2
+    away: 1
+  status: result
+  time: '15:00'
+- id: 72740990
+  teams:
+    home: Halifax
+    away: Scunthorpe
+  score:
+    home: 1
+    away: 2
+  status: result
+  time: '15:00'
+- id: 72740994
+  teams:
+    home: Hornchurch
+    away: Boreham
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '15:00'
+- id: 72740996
+  teams:
+    home: Sutton
+    away: Southend
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '15:00'
+- id: 72740998
+  teams:
+    home: Tamworth
+    away: Kidderminster
+  score:
+    home: 2
+    away: 6
+  status: result
+  time: '15:00'
+- id: 72741002
+  teams:
+    home: Woking
+    away: Yeovil
+  score:
+    home: 2
+    away: 1
+  status: result
+  time: '15:00'
+- id: 72741004
+  teams:
+    home: Worthing
+    away: Aldershot
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '15:00'
+- id: 73576822
+  teams:
+    home: Arema FC
+    away: Persita Tangerang
+  score:
+    home: 1
+    away: 0
+  status: result
+  time: 08:30
+- id: 73576824
+  teams:
+    home: Borneo Samarinda
+    away: Madura United
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '12:00'
+- id: 72531096
+  teams:
+    home: Madeira
+    away: Braga
+  score:
+    home: 0
+    away: 2
+  status: recentlyended
+  time: '18:00'
+- id: 72531094
+  teams:
+    home: Gil Vicente
+    away: FC Arouca
+  score:
+    home: 1
+    away: 1
+  status: live
+  time: '18:45'
 basketball: []
-tennis: []
-ice_hockey: []
+tennis:
+- id: 78222384
+  teams:
+    home: Alcaraz, Carlos
+    away: Musetti, Lorenzo
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: '16:50'
+- id: 78224726
+  teams:
+    home: Zverev, Alexander
+    away: Djokovic, Novak
+  score:
+    home: 0
+    away: 1
+  status: live
+  time: '18:50'
+- id: 78140430
+  teams:
+    home: Alcaraz, Carlos (Srl)
+    away: Gea, Arthur (Srl)
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '13:00'
+- id: 78140428
+  teams:
+    home: Svajda, Zachary (Srl)
+    away: Bublik, Alexander (Srl)
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: '14:00'
+- id: 78140426
+  teams:
+    home: Droguet, Titouan (Srl)
+    away: Samuel, Toby (Srl)
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: '15:00'
+- id: 78140424
+  teams:
+    home: Khachanov, Karen (Srl)
+    away: Faria, Jaime (Srl)
+  score:
+    home: 2
+    away: 1
+  status: result
+  time: '16:00'
+- id: 78140422
+  teams:
+    home: Auger Aliassime, Felix (SRL)
+    away: Mannarino, Adrian (Srl)
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '17:00'
+- id: 78140420
+  teams:
+    home: Altmaier, Daniel (Srl)
+    away: Humbert, Ugo (Srl)
+  score:
+    home: 1
+    away: 1
+  status: live
+  time: '18:00'
+- id: 78140418
+  teams:
+    home: Molcan, Alex (Srl)
+    away: Griekspoor, Tallon (Srl)
+  score:
+    home: 0
+    away: 0
+  status: live
+  time: '19:00'
+ice_hockey:
+- id: 73238754
+  teams:
+    home: Graz 99ers
+    away: Olimpija Ljubljana
+  score:
+    home: 4
+    away: 2
+  status: recentlyended
+  time: '17:30'
+- id: 73238760
+  teams:
+    home: Fehervar
+    away: Ferencvaros-Esmtk
+  score:
+    home: 1
+    away: 2
+  status: live
+  time: '18:15'
+- id: 73238758
+  teams:
+    home: Innsbruck
+    away: Pioneers Vorarlberg
+  score:
+    home: 4
+    away: 1
+  status: live
+  time: '18:15'
+- id: 73238756
+  teams:
+    home: Villach
+    away: Vienna Capitals
+  score:
+    home: 0
+    away: 6
+  status: live
+  time: '18:15'
+- id: 73238764
+  teams:
+    home: Milano HC
+    away: Pustertal
+  score:
+    home: 1
+    away: 2
+  status: live
+  time: '18:45'
+- id: 73238762
+  teams:
+    home: Sudtirol
+    away: Salzburg
+  score:
+    home: 2
+    away: 1
+  status: live
+  time: '18:45'
+- id: 72019522
+  teams:
+    home: Budejovice
+    away: Litvinov
+  score:
+    home: 5
+    away: 2
+  status: result
+  time: '16:30'
+- id: 72019526
+  teams:
+    home: Plzen
+    away: Mountfield HK
+  score:
+    home: 2
+    away: 1
+  status: result
+  time: '16:30'
+- id: 72019524
+  teams:
+    home: Vitkovice
+    away: Mlada Bo.
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '16:30'
+- id: 72019532
+  teams:
+    home: Bili Tygri
+    away: Trinec
+  score:
+    home: 4
+    away: 2
+  status: recentlyended
+  time: '17:00'
+- id: 72019528
+  teams:
+    home: Kometa
+    away: Pardubice
+  score:
+    home: 5
+    away: 2
+  status: recentlyended
+  time: '17:00'
+- id: 72019530
+  teams:
+    home: Rytiri Kladno
+    away: Olomouc
+  score:
+    home: 4
+    away: 7
+  status: recentlyended
+  time: '17:00'
+- id: 72019534
+  teams:
+    home: Sparta Prague
+    away: Karlovy Vary
+  score:
+    home: 4
+    away: 1
+  status: result
+  time: '17:00'
+- id: 73350576
+  teams:
+    home: Odense
+    away: Herning
+  score:
+    home: 1
+    away: 3
+  status: live
+  time: '18:00'
+- id: 73350574
+  teams:
+    home: Sonderjyske
+    away: Esbjerg
+  score:
+    home: 0
+    away: 2
+  status: live
+  time: '18:00'
+- id: 73350578
+  teams:
+    home: Frederikshavn
+    away: Aalborg
+  score:
+    home: 3
+    away: 1
+  status: live
+  time: '18:30'
+- id: 73350580
+  teams:
+    home: Rodovre
+    away: Rungsted
+  score:
+    home: 2
+    away: 3
+  status: live
+  time: '18:30'
+- id: 72116746
+  teams:
+    home: Kiekko-Espoo
+    away: Tappara
+  score:
+    home: 3
+    away: 6
+  status: result
+  time: '15:30'
+- id: 72116748
+  teams:
+    home: JYP
+    away: HIFK
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: '16:30'
+- id: 72116750
+  teams:
+    home: KooKoo
+    away: Karpat
+  score:
+    home: 1
+    away: 2
+  status: result
+  time: '16:30'
+- id: 72116752
+  teams:
+    home: Lukko
+    away: KalPa
+  score:
+    home: 2
+    away: 5
+  status: result
+  time: '16:30'
+- id: 72116754
+  teams:
+    home: SaiPa
+    away: Pelicans
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: '16:30'
+- id: 72677782
+  teams:
+    home: Bad Nauheim
+    away: Weiden
+  score:
+    home: 5
+    away: 0
+  status: live
+  time: '18:30'
+- id: 72677776
+  teams:
+    home: Bietigheim-Bissingen
+    away: "Wei\xDFwasser"
+  score:
+    home: 2
+    away: 0
+  status: live
+  time: '18:30'
+- id: 72677780
+  teams:
+    home: Crimmitschau
+    away: Freiburg
+  score:
+    home: 3
+    away: 3
+  status: live
+  time: '18:30'
+- id: 72677778
+  teams:
+    home: Dusseldorf
+    away: Landshut
+  score:
+    home: 2
+    away: 3
+  status: live
+  time: '18:30'
+- id: 72677772
+  teams:
+    home: Kassel
+    away: Rosenheim
+  score:
+    home: 4
+    away: 0
+  status: live
+  time: '18:30'
+- id: 72677774
+  teams:
+    home: Memmingen Indians
+    away: Dresden
+  score:
+    home: 3
+    away: 0
+  status: live
+  time: '18:30'
 table_tennis:
 - id: 78180440
   teams:
@@ -273,6 +777,15 @@ table_tennis:
     away: 1
   status: result
   time: 04:30
+- id: 78256926
+  teams:
+    home: Bohac, Martin
+    away: Grohsgott, Jiri
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '14:30'
 - id: 78224986
   teams:
     home: Molka, Bartlomiej
@@ -300,6 +813,33 @@ table_tennis:
     away: 3
   status: result
   time: 06:00
+- id: 78222442
+  teams:
+    home: Sikora, Filip
+    away: Vicherek, Petr
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '12:40'
+- id: 78242372
+  teams:
+    home: Benes, Radek
+    away: Precek, Erik
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: '15:15'
+- id: 78251048
+  teams:
+    home: Bochnak, David
+    away: Dvorak, Petr
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '17:55'
 - id: 78182892
   teams:
     home: Burkacki, Adrian
@@ -993,3 +1533,39 @@ table_tennis:
     away: 3
   status: result
   time: 06:15
+- id: 78217058
+  teams:
+    home: Eliasz, Adrian
+    away: Przewlocki, Jacek
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '15:20'
+- id: 78216554
+  teams:
+    home: Kolek, Maciej
+    away: Linek, Adam
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '16:45'
+- id: 78216112
+  teams:
+    home: Tobiasz, Wojciech
+    away: Jadach, Oskar
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '16:55'
+- id: 78216558
+  teams:
+    home: Linek, Adam
+    away: Lamperski, Jakub
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '17:30'
