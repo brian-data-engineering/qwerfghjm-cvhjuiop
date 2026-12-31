@@ -69,8 +69,125 @@ soccer:
   score:
     home: 1
     away: 3
-  status: recentlyended
+  status: result
   time: '15:10'
+- id: 76638976
+  teams:
+    home: Al-Ittihad FC
+    away: Al-Taawoun FC
+  score:
+    home: 2
+    away: 2
+  status: result
+  time: '17:00'
+- id: 78108444
+  teams:
+    home: Lithuania Srl
+    away: Malta Srl
+  score:
+    home: 1
+    away: 1
+  status: result
+  time: '11:00'
+- id: 78108446
+  teams:
+    home: Romania SRL
+    away: Finland
+  score:
+    home: 1
+    away: 2
+  status: result
+  time: '11:00'
+- id: 78108448
+  teams:
+    home: United Arab Emirates Srl
+    away: Vietnam Srl
+  score:
+    home: 4
+    away: 1
+  status: result
+  time: '11:00'
+- id: 78108450
+  teams:
+    home: USA SRL
+    away: Brazil SRL
+  score:
+    home: 1
+    away: 0
+  status: result
+  time: '11:00'
+- id: 78108458
+  teams:
+    home: Argentina SRL
+    away: Bolivia SRL
+  score:
+    home: 1
+    away: 0
+  status: result
+  time: '12:00'
+- id: 78108454
+  teams:
+    home: Belarus Srl
+    away: Faroe Islands Srl
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '12:00'
+- id: 78108452
+  teams:
+    home: Germany SRL
+    away: Greece Srl
+  score:
+    home: 0
+    away: 1
+  status: result
+  time: '12:00'
+- id: 78108456
+  teams:
+    home: Luxembourg Srl
+    away: San Marino Srl
+  score:
+    home: 5
+    away: 0
+  status: result
+  time: '12:00'
+- id: 72522254
+  teams:
+    home: Airbus UK Broughton
+    away: Connah's Quay Nomads
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '12:30'
+- id: 72522250
+  teams:
+    home: Cardiff Metropolitan Uni
+    away: Barry Town Utd. FC
+  score:
+    home: 4
+    away: 0
+  status: result
+  time: '12:30'
+- id: 72522264
+  teams:
+    home: The New Saints FC
+    away: Holywell Town
+  score:
+    home: 4
+    away: 1
+  status: result
+  time: '12:30'
+- id: 72522252
+  teams:
+    home: Ammanford
+    away: Trefelin BGC
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '14:30'
 basketball:
 - id: 72016974
   teams:
@@ -189,6 +306,51 @@ basketball:
     away: 105
   status: result
   time: 03:00
+- id: 73720140
+  teams:
+    home: Charlotte
+    away: San Antonio
+  score:
+    home: 93
+    away: 115
+  status: result
+  time: '18:00'
+- id: 73720142
+  teams:
+    home: Atlanta
+    away: Milwaukee
+  score:
+    home: 128
+    away: 111
+  status: result
+  time: '20:00'
+- id: 73720144
+  teams:
+    home: Cleveland
+    away: LA Clippers
+  score:
+    home: 135
+    away: 123
+  status: recentlyended
+  time: '20:00'
+- id: 73720146
+  teams:
+    home: Indiana
+    away: Orlando
+  score:
+    home: 110
+    away: 135
+  status: recentlyended
+  time: '20:00'
+- id: 73720148
+  teams:
+    home: Minnesota
+    away: Denver
+  score:
+    home: 78
+    away: 86
+  status: live
+  time: '21:00'
 tennis:
 - id: 78140292
   teams:
@@ -213,10 +375,100 @@ tennis:
     home: Tiafoe, Frances (Srl)
     away: Paul, Tommy (Srl)
   score:
-    home: 0
-    away: 0
-  status: live
+    home: 1
+    away: 2
+  status: result
   time: '17:00'
+- id: 78140298
+  teams:
+    home: Jacquet, Kyrian (Srl)
+    away: Borges, Nuno (Srl)
+  score:
+    home: 1
+    away: 2
+  status: result
+  time: '19:00'
+- id: 78140476
+  teams:
+    home: Andreeva, Mirra (Srl)
+    away: Bouzkova, Marie (Srl)
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '13:00'
+- id: 78140478
+  teams:
+    home: Stearns, Peyton (Srl)
+    away: Sasnovich, Aliaksandra (Srl)
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '15:00'
+- id: 78140480
+  teams:
+    home: Swiatek, Iga (Srl)
+    away: Oliynykova, Oleksandra (Srl)
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '17:00'
+- id: 78140466
+  teams:
+    home: Keys, Madison (Srl)
+    away: Alexandrova, Ekaterina (Srl)
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '19:00'
+- id: 78314822
+  teams:
+    home: Eichenseher, David
+    away: Bozemoj, Brian
+  score:
+    home: 1
+    away: 2
+  status: result
+  time: 08:00
+- id: 78314820
+  teams:
+    home: Paardekooper, Stijn
+    away: van Assendelft, Jip
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: 08:00
+- id: 78314818
+  teams:
+    home: Gavrielides, Liam
+    away: Hammes, Tim
+  score:
+    home: 2
+    away: 0
+  status: result
+  time: '12:55'
+- id: 78314824
+  teams:
+    home: Alam, Peter
+    away: Zielinski, Marcel
+  score:
+    home: 1
+    away: 2
+  status: result
+  time: '14:55'
+- id: 78314850
+  teams:
+    home: Stanke, Cedric
+    away: Bosse, Philipp
+  score:
+    home: 0
+    away: 2
+  status: result
+  time: 08:00
 ice_hockey:
 - id: 72484390
   teams:
@@ -227,6 +479,24 @@ ice_hockey:
     away: 3
   status: result
   time: '12:00'
+- id: 75517002
+  teams:
+    home: Finland
+    away: Slovakia
+  score:
+    home: 5
+    away: 2
+  status: live
+  time: '20:30'
+- id: 75517022
+  teams:
+    home: Latvia
+    away: Switzerland
+  score:
+    home: 3
+    away: 7
+  status: result
+  time: '18:00'
 table_tennis:
 - id: 78276886
   teams:
