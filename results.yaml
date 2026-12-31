@@ -1,5 +1,50 @@
-soccer: []
-basketball: []
+soccer:
+- id: 72897486
+  teams:
+    home: Central Coast Mariners
+    away: Melbourne City FC
+  score:
+    home: 0
+    away: 2
+  status: live
+  time: 08:00
+- id: 73928224
+  teams:
+    home: Central Coast Mariners
+    away: Melbourne City FC
+  score:
+    home: 0
+    away: 1
+  status: result
+  time: 05:15
+- id: 78221848
+  teams:
+    home: Cartagines
+    away: Saprissa
+  score:
+    home: 1
+    away: 1
+  status: result
+  time: 02:00
+basketball:
+- id: 72016974
+  teams:
+    home: Illawarra
+    away: SE Melbourne
+  score:
+    home: 93
+    away: 100
+  status: result
+  time: 06:30
+- id: 72016976
+  teams:
+    home: Cairns
+    away: Breakers
+  score:
+    home: 31
+    away: 19
+  status: live
+  time: 08:30
 tennis: []
 ice_hockey: []
 table_tennis:
@@ -64,7 +109,7 @@ table_tennis:
   score:
     home: 3
     away: 2
-  status: recentlyended
+  status: result
   time: 01:00
 - id: 78276910
   teams:
