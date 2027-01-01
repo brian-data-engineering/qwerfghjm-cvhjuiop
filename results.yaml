@@ -1,5 +1,896 @@
-soccer: []
-basketball: []
+soccer:
+- id: 72897488
+  teams:
+    home: Auckland
+    away: Adelaide United FC
+  score:
+    home: 1
+    away: 2
+  status: result
+  time: 04:00
+- id: 72897490
+  teams:
+    home: Western Sydney Wanderers
+    away: Macarthur
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 08:00
+- id: 73928226
+  teams:
+    home: Newcastle Jets
+    away: Wellington Phoenix
+  score:
+    home: 1
+    away: 2
+  status: result
+  time: 06:00
+basketball:
+- id: 72016978
+  teams:
+    home: Tasmania Jackjumpers
+    away: Perth
+  score:
+    home: 69
+    away: 96
+  status: result
+  time: 08:30
+- id: 74786294
+  teams:
+    home: Guangzhou L.L.
+    away: Jiangsu Dragons
+  score:
+    home: 43
+    away: 42
+  status: live
+  time: '11:35'
+- id: 74786302
+  teams:
+    home: Ningbo Rockets
+    away: Flying Tigers
+  score:
+    home: 36
+    away: 40
+  status: live
+  time: '11:35'
+- id: 74786300
+  teams:
+    home: Quingdao Eagles
+    away: Brave Dragons
+  score:
+    home: 32
+    away: 21
+  status: live
+  time: '11:35'
+- id: 74786284
+  teams:
+    home: Rong Gang
+    away: Sichuan Whales
+  score:
+    home: 38
+    away: 33
+  status: live
+  time: '11:35'
+- id: 74786348
+  teams:
+    home: Shandong Hi-Speed
+    away: Guangsha Lions
+  score:
+    home: 38
+    away: 35
+  status: live
+  time: '11:35'
+- id: 74786192
+  teams:
+    home: Shanghai Sharks
+    away: Beijing Ducks
+  score:
+    home: 31
+    away: 33
+  status: live
+  time: '11:35'
+- id: 74527868
+  teams:
+    home: Ziona
+    away: Unet Holon
+  score:
+    home: 49
+    away: 53
+  status: live
+  time: '11:00'
+- id: 72696598
+  teams:
+    home: Storks
+    away: Brave Warriors
+  score:
+    home: 88
+    away: 98
+  status: result
+  time: 05:05
+- id: 72696600
+  teams:
+    home: Brave Thunders
+    away: Happinets
+  score:
+    home: 75
+    away: 72
+  status: result
+  time: 06:05
+- id: 72696602
+  teams:
+    home: Toyota Alvark
+    away: Crane Thunders
+  score:
+    home: 80
+    away: 84
+  status: result
+  time: 08:05
 tennis: []
 ice_hockey: []
-table_tennis: []
+table_tennis:
+- id: 78306152
+  teams:
+    home: Dvorak, Vitek
+    away: Sychra, Martin
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 00:00
+- id: 78307120
+  teams:
+    home: Kucirek, Ondrej
+    away: Parhomenko, Dmitro
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 00:00
+- id: 78306114
+  teams:
+    home: Svacha, Ondrej
+    away: Urbaniec, Radim
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 00:00
+- id: 78307102
+  teams:
+    home: Plachy, Jiri
+    away: Holovatiuk, Yurii
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 00:30
+- id: 78306128
+  teams:
+    home: Regner, Michal
+    away: Pycha, Patrik
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 00:30
+- id: 78306172
+  teams:
+    home: Simecek, Jan
+    away: Hofman, Denis
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 00:30
+- id: 78307236
+  teams:
+    home: Parhomenko, Dmitro
+    away: Guliak, Roman
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: 01:00
+- id: 78306094
+  teams:
+    home: Sychra, Martin
+    away: Krejci, Richard
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: 01:00
+- id: 78306156
+  teams:
+    home: Urbaniec, Radim
+    away: Vejvoda, Viktor
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 01:00
+- id: 78306116
+  teams:
+    home: Dvorak, Vitek
+    away: Pycha, Patrik
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 01:30
+- id: 78307146
+  teams:
+    home: Kucirek, Ondrej
+    away: Holovatiuk, Yurii
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 01:30
+- id: 78306150
+  teams:
+    home: Svacha, Ondrej
+    away: Hofman, Denis
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: 01:30
+- id: 78307122
+  teams:
+    home: Guliak, Roman
+    away: Plachy, Jiri
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 02:00
+- id: 78306228
+  teams:
+    home: Krejci, Richard
+    away: Regner, Michal
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: 02:00
+- id: 78306180
+  teams:
+    home: Vejvoda, Viktor
+    away: Simecek, Jan
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: 02:00
+- id: 78306086
+  teams:
+    home: Hofman, Denis
+    away: Urbaniec, Radim
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 02:30
+- id: 78307238
+  teams:
+    home: Holovatiuk, Yurii
+    away: Parhomenko, Dmitro
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: 02:30
+- id: 78306096
+  teams:
+    home: Pycha, Patrik
+    away: Sychra, Martin
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: 02:30
+- id: 78307198
+  teams:
+    home: Guliak, Roman
+    away: Kucirek, Ondrej
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 03:00
+- id: 78306142
+  teams:
+    home: Krejci, Richard
+    away: Dvorak, Vitek
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 03:00
+- id: 78306166
+  teams:
+    home: Vejvoda, Viktor
+    away: Svacha, Ondrej
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 03:00
+- id: 78307210
+  teams:
+    home: Parhomenko, Dmitro
+    away: Plachy, Jiri
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 03:30
+- id: 78306084
+  teams:
+    home: Sychra, Martin
+    away: Regner, Michal
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 03:30
+- id: 78306146
+  teams:
+    home: Urbaniec, Radim
+    away: Simecek, Jan
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 03:30
+- id: 78347892
+  teams:
+    home: Kucirek, Ondrej
+    away: Holovatiuk, Yurii
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 04:00
+- id: 78347906
+  teams:
+    home: Urbaniec, Radim
+    away: Hofman, Denis
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 04:00
+- id: 78347902
+  teams:
+    home: Krejci, Richard
+    away: Dvorak, Vitek
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 04:03
+- id: 78347894
+  teams:
+    home: Guliak, Roman
+    away: Parhomenko, Dmitro
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: 04:30
+- id: 78347904
+  teams:
+    home: Regner, Michal
+    away: Sychra, Martin
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 04:30
+- id: 78347908
+  teams:
+    home: Simecek, Jan
+    away: Svacha, Ondrej
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 04:30
+- id: 78327544
+  teams:
+    home: Jasek, Milan
+    away: Mikula, David
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 07:00
+- id: 78327578
+  teams:
+    home: Kolar, Milan
+    away: Vlachy, Lubos
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 07:00
+- id: 78327656
+  teams:
+    home: Kulhanek, Tomas
+    away: Vizek, Martin
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 07:00
+- id: 78327614
+  teams:
+    home: Nesnera, Jiri
+    away: Postelt, Tomas
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: 07:00
+- id: 78327654
+  teams:
+    home: Zidek, Vaclav
+    away: Heczko, Marcel
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 07:00
+- id: 78327454
+  teams:
+    home: Horak, David
+    away: Pleskot, Jan
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 07:30
+- id: 78327440
+  teams:
+    home: Koubek, Vojtech
+    away: Kanera, Jan
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 07:30
+- id: 78327620
+  teams:
+    home: Neuwirth SR, Jaroslav
+    away: Rychlik, Evzen
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: 07:30
+- id: 78327674
+  teams:
+    home: Sobisek, Martin
+    away: Krticka, Lubos
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: 07:30
+- id: 78327452
+  teams:
+    home: Virag, Alexandr
+    away: Varecha, Pavel
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: 07:30
+- id: 78327446
+  teams:
+    home: Heczko, Marcel
+    away: Neuwirth SR, Jaroslav
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: 08:00
+- id: 78327708
+  teams:
+    home: Mikula, David
+    away: Virag, Alexandr
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 08:00
+- id: 78327572
+  teams:
+    home: Postelt, Tomas
+    away: Koubek, Vojtech
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 08:00
+- id: 78327640
+  teams:
+    home: Vizek, Martin
+    away: Sobisek, Martin
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 08:00
+- id: 78327672
+  teams:
+    home: Vlachy, Lubos
+    away: Horak, David
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 08:00
+- id: 78327450
+  teams:
+    home: Kanera, Jan
+    away: Nesnera, Jiri
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: 08:30
+- id: 78327700
+  teams:
+    home: Krticka, Lubos
+    away: Kulhanek, Tomas
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: 08:30
+- id: 78327684
+  teams:
+    home: Pleskot, Jan
+    away: Kolar, Milan
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: 08:30
+- id: 78327692
+  teams:
+    home: Rychlik, Evzen
+    away: Zidek, Vaclav
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: 08:30
+- id: 78327530
+  teams:
+    home: Varecha, Pavel
+    away: Jasek, Milan
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: 08:30
+- id: 78327594
+  teams:
+    home: Jasek, Milan
+    away: Virag, Alexandr
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 09:00
+- id: 78327724
+  teams:
+    home: Kolar, Milan
+    away: Horak, David
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 09:00
+- id: 78327644
+  teams:
+    home: Kulhanek, Tomas
+    away: Sobisek, Martin
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 09:00
+- id: 78327586
+  teams:
+    home: Nesnera, Jiri
+    away: Koubek, Vojtech
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: 09:00
+- id: 78327498
+  teams:
+    home: Zidek, Vaclav
+    away: Neuwirth SR, Jaroslav
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 09:00
+- id: 78327468
+  teams:
+    home: Heczko, Marcel
+    away: Rychlik, Evzen
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 09:30
+- id: 78327636
+  teams:
+    home: Mikula, David
+    away: Varecha, Pavel
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: 09:30
+- id: 78327730
+  teams:
+    home: Postelt, Tomas
+    away: Kanera, Jan
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: 09:30
+- id: 78327554
+  teams:
+    home: Vizek, Martin
+    away: Krticka, Lubos
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: 09:30
+- id: 78327600
+  teams:
+    home: Vlachy, Lubos
+    away: Pleskot, Jan
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: 09:30
+- id: 78357828
+  teams:
+    home: Heczko, Marcel
+    away: Rychlik, Evzen
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '10:00'
+- id: 78358018
+  teams:
+    home: Koubek, Vojtech
+    away: Kanera, Jan
+  score:
+    home: 3
+    away: 2
+  status: result
+  time: '10:00'
+- id: 78358012
+  teams:
+    home: Krticka, Lubos
+    away: Sobisek, Martin
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '10:00'
+- id: 78357892
+  teams:
+    home: Virag, Alexandr
+    away: Mikula, David
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '10:00'
+- id: 78357766
+  teams:
+    home: Vlachy, Lubos
+    away: Pleskot, Jan
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '10:00'
+- id: 78357768
+  teams:
+    home: Horak, David
+    away: Kolar, Milan
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '10:30'
+- id: 78358014
+  teams:
+    home: Kulhanek, Tomas
+    away: Vizek, Martin
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '10:30'
+- id: 78358020
+  teams:
+    home: Nesnera, Jiri
+    away: Postelt, Tomas
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: '10:30'
+- id: 78357894
+  teams:
+    home: Varecha, Pavel
+    away: Jasek, Milan
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '10:30'
+- id: 78357830
+  teams:
+    home: Zidek, Vaclav
+    away: Neuwirth SR, Jaroslav
+  score:
+    home: 0
+    away: 3
+  status: result
+  time: '10:30'
+- id: 78327682
+  teams:
+    home: Briska, Jan
+    away: Syroha, Michal
+  score:
+    home: 2
+    away: 3
+  status: result
+  time: '11:00'
+- id: 78327472
+  teams:
+    home: Langer, Daniel
+    away: Machander, Dalimil
+  score:
+    home: 1
+    away: 3
+  status: result
+  time: '11:00'
+- id: 78327526
+  teams:
+    home: Niezgoda, Rostislav
+    away: Dzida, Jan
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '11:00'
+- id: 78327738
+  teams:
+    home: Strnad, Jaroslav (1964)
+    away: Hruska Sr, Vaclav
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '11:00'
+- id: 78327630
+  teams:
+    home: Trinta, Mihail
+    away: Dolezal, Vaclav
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '11:00'
+- id: 78327726
+  teams:
+    home: Briza, Frantisek
+    away: Vlachy, Lubos
+  score:
+    home: 3
+    away: 1
+  status: result
+  time: '11:30'
+- id: 78358996
+  teams:
+    home: Neuwirth SR, Jaroslav
+    away: Heczko, Marcel
+  score:
+    home: 3
+    away: 1
+  status: recentlyended
+  time: '11:30'
+- id: 78327510
+  teams:
+    home: Opanasiuk, Dmytro
+    away: Biolek, Martin
+  score:
+    home: 3
+    away: 1
+  status: recentlyended
+  time: '11:30'
+- id: 78327492
+  teams:
+    home: Priesol, Daniel
+    away: Berdych, Pavel
+  score:
+    home: 3
+    away: 0
+  status: result
+  time: '11:30'
+- id: 78327688
+  teams:
+    home: Trojan, Frantisek
+    away: Svec, Jiri
+  score:
+    home: 3
+    away: 1
+  status: recentlyended
+  time: '11:30'
+- id: 78327646
+  teams:
+    home: Dolezal, Vaclav
+    away: Briza, Frantisek
+  score:
+    home: 1
+    away: 3
+  status: live
+  time: '12:00'
+- id: 78327528
+  teams:
+    home: Dzida, Jan
+    away: Opanasiuk, Dmytro
+  score:
+    home: 1
+    away: 2
+  status: live
+  time: '12:00'
+- id: 78327574
+  teams:
+    home: Hruska Sr, Vaclav
+    away: Priesol, Daniel
+  score:
+    home: 1
+    away: 2
+  status: live
+  time: '12:00'
+- id: 78358646
+  teams:
+    home: Machander, Dalimil
+    away: Neuwirth SR, Jaroslav
+  score:
+    home: 2
+    away: 1
+  status: live
+  time: '12:00'
+- id: 78327604
+  teams:
+    home: Syroha, Michal
+    away: Trojan, Frantisek
+  score:
+    home: 2
+    away: 1
+  status: live
+  time: '12:00'
